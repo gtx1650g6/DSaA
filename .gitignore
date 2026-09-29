@@ -1,0 +1,6 @@
+# virtual environment
+venv/
+
+# generated data test
+data/generated/*
+!data/generated/.gitkeep
